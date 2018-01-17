@@ -19,3 +19,15 @@ Not yet, however the update for this feature is coming soon
 ### **How come I have a time limit in one server, yet I can use the command in another server?**
 
 The Time Limit I have is based on shards, so if the guilds you use pokebot are on different shards there will be a different time limit. However, in the future, planning on making time limit across shards will come
+
+<br>
+
+###  **Why dont I have 2 of the same pokemon or more in my inventory?**
+
+Duplicates of pokemon have been disabled for a long time. They may although have a come back in the near future.
+
+<br>
+
+###  **What are shards?**
+
+As bots grow and are added to an increasing number of guilds, some developers may find it necessary to break or split portions of their bots operations into separate logical processes. As such, Discord gateways implement a method of user-controlled guild sharding which allows for splitting events across a number of gateway connections. Guild sharding is entirely user controlled, and requires no state-sharing between separate connections to operate.
