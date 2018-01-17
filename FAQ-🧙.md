@@ -28,6 +28,12 @@ Duplicates of pokemon have been disabled for a long time. They may although have
 
 <br>
 
+###  **Why is Pokebot working in one server, but not another?**
+
+Shard may be down due to Discord API
+
+<br>
+
 ###  **What are shards?**
 
 As bots grow and are added to an increasing number of guilds, some developers may find it necessary to break or split portions of their bots operations into separate logical processes. As such, Discord gateways implement a method of user-controlled guild sharding which allows for splitting events across a number of gateway connections. Guild sharding is entirely user controlled, and requires no state-sharing between separate connections to operate.
