@@ -1,3 +1,10 @@
+###  **Where are my pokemon that I captured?**
+
+There appears to be a mem. leak in the server, this is the issue of users not recieving. Until enough donations are made, this issue may occur for a while for the server upgrade.
+
+<br>
+
+
 ###  **I  am receiving an error on Lowercase of undefined, did I do something wrong?**
 
 Its an error with the db handling your Pokemon, but no worries, you still received one!
